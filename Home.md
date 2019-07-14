@@ -1,0 +1,3 @@
+Welcome to the IronOS wiki!
+
+This project is meant to be a learning experience for operating system development and for the Rust programming language. The roadmap for this project includes creating an initial implementation of an operating system in C, learning Rust, developing a basic operating system in Rust using blog_os tutorial, and then, finally, creating a more advanced Rust implementation with some unique, novel features.
